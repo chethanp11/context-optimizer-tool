@@ -2,7 +2,7 @@
 
 A small Python library that converts a JSON file to TOON (Token-Oriented Object Notation) just before you pass its contents to a model. Keep JSON for APIs, storage, and tool calls. No model SDK, credentials, or network calls are needed to run the conversion. It uses the [official TOON Python encoder](https://pypi.org/project/toon-format/).
 
-## Install and run
+## Install and run 
 
 Python 3.10+. From this repository:
 
