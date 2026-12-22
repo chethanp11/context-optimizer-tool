@@ -4,11 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "context-optimizer-tool"
-version = "0.1.0"
+version = "0.2.0"
 description = "Convert JSON to TOON before passing data to a language model."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["toon-format==1.2.0"]
+
+[project.optional-dependencies]
+tokens = ["tiktoken>=0.8,<1"]
 
 [project.scripts]
 context-optimizer = "context_optimizer_tool.__main__:main"
