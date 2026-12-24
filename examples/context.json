@@ -1,6 +1,6 @@
 {
   "regions": [
-    {"region": "South", "orders": 120},
-    {"region": "West", "orders": 94}
+    {"region": "South", "claims": 120},
+    {"region": "West", "claims": 94}
   ]
 }

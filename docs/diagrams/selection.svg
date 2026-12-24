@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" width="900" height="425" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">How automatic format selection works</title>
+<desc id="desc">Parse valid JSON. Check a TOON round trip, then apply the savings threshold or use compact JSON.</desc>
+<defs>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#6d84a2"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="898" height="423" rx="19" fill="#f6f9ff" stroke="#cbd9eb"/>
+<text x="32" y="48" fill="#112846" font-size="28" font-weight="700" text-anchor="start">How automatic format selection works</text>
+<text x="32" y="82" fill="#48617a" font-size="19" font-weight="400" text-anchor="start">The application keeps JSON. Only the copy sent to the model changes.</text>
+<rect x="32" y="111" width="257" height="126" rx="12" fill="#e9f0ff" stroke="none"/>
+<circle cx="60" cy="145" r="17" fill="#2354c7"/>
+<text x="60" y="151" fill="white" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="87" y="151" fill="#2354c7" font-size="18" font-weight="700" text-anchor="start">Parse once</text>
+<text x="49" y="187" fill="#112846" font-size="18" font-weight="400" text-anchor="start">Reject duplicate keys</text>
+<text x="49" y="211" fill="#112846" font-size="18" font-weight="400" text-anchor="start">and invalid numbers.</text>
+<path d="M289 174h27" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="320" y="111" width="257" height="126" rx="12" fill="#f0eaff" stroke="none"/>
+<circle cx="348" cy="145" r="17" fill="#6942b4"/>
+<text x="348" y="151" fill="white" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<text x="375" y="151" fill="#6942b4" font-size="18" font-weight="700" text-anchor="start">Encode a copy</text>
+<text x="337" y="187" fill="#112846" font-size="18" font-weight="400" text-anchor="start">Keep compact JSON</text>
+<text x="337" y="211" fill="#112846" font-size="18" font-weight="400" text-anchor="start">and prepare TOON.</text>
+<path d="M577 174h27" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="608" y="111" width="257" height="126" rx="12" fill="#ddf6ee" stroke="none"/>
+<circle cx="636" cy="145" r="17" fill="#067564"/>
+<text x="636" y="151" fill="white" font-size="17" font-weight="700" text-anchor="middle">3</text>
+<text x="663" y="151" fill="#067564" font-size="18" font-weight="700" text-anchor="start">Decode and compare</text>
+<text x="625" y="187" fill="#112846" font-size="18" font-weight="400" text-anchor="start">Check the parsed value,</text>
+<text x="625" y="211" fill="#112846" font-size="18" font-weight="400" text-anchor="start">including null and types.</text>
+<path d="M739 237v20H242v25" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M739 237v45" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="32" y="287" width="410" height="112" rx="12" fill="white" stroke="#cbd9eb"/>
+<rect x="455" y="287" width="410" height="112" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="49" y="321" fill="#067564" font-size="21" font-weight="700" text-anchor="start">Passed · measure both</text>
+<text x="49" y="351" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">Choose TOON if it saves at least the</text>
+<text x="49" y="376" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">minimum. Otherwise keep compact JSON.</text>
+<text x="474" y="321" fill="#a44219" font-size="21" font-weight="700" text-anchor="start">Check failed · keep JSON</text>
+<text x="474" y="351" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">Report the failed check. The TOON size</text>
+<text x="474" y="376" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">is unknown and appears as null.</text>
+</svg>
