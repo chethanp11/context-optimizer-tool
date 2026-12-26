@@ -22,7 +22,7 @@ queues[2]{desk,received,held}:
   ACH,12,null
 ```
 
-In this fictional snapshot the wire desk has nine instructions outside the hold queue. The ACH count is unknown. A successful conversion preserves that missing value. Test separately that the assistant also understands it.
+In this example, the wire desk has nine instructions outside the hold queue. The ACH count is unknown. A successful conversion preserves that missing value. Test separately that the assistant also understands it.
 
 ## Install and run
 
